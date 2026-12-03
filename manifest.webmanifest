@@ -1,0 +1,21 @@
+{
+  "name": "SENT FROM DESERT",
+  "short_name": "SFD",
+  "description": "App oficial de SENT FROM DESERT: equipos, vitrina, The Desert Throne, merch y calculadora de ELO.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#120c07",
+  "theme_color": "#120c07",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Calculadora ELO", "short_name": "ELO", "url": "./#elo" },
+    { "name": "The Desert Throne", "short_name": "Throne", "url": "./#throne" }
+  ]
+}
